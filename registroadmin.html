@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ParkingAdmin - Registro</title>
+    <link rel="stylesheet" href="Registroadmin.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-icon"><img src="Img/image-removebg-preview.png" alt="Logo de EasyPark"></div>
+                <span class="logo-text">ParkingAdmin</span>
+            </div>
+            <div class="header-right">
+                <a href="login.html" class="session-text">Iniciar Sesión</a>
+                <a href="index.html" class="help-btn">Inicio</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+        <div class="form-container">
+            <!-- Progress Steps -->
+            <div class="steps-header">
+                <h1 class="main-title">Registro de Administrador</h1>
+                <span class="step-counter">Paso 1 de 4</span>
+            </div>
+
+            <div class="progress-steps">
+                <div class="step active">
+                    <div class="step-number">1</div>
+                    <span class="step-label">Datos Personales</span>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <span class="step-label">Información del Parqueadero</span>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <span class="step-label">Configuración</span>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <span class="step-label">Verificación</span>
+                </div>
+            </div>
+
+            <!-- Step 1: Datos Personales -->
+            <div class="form-section step-content" id="step1">
+                <h2 class="section-title">Información Personal</h2>
+                <p class="section-subtitle">Completa tus datos personales para crear tu cuenta de administrador</p>
+
+                <form class="registration-form" id="step1Form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nombres">Nombres</label>
+                            <input type="text" id="nombres" name="nombres" placeholder="Ingresa tus nombres" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="apellidos">Apellidos</label>
+                            <input type="text" id="apellidos" name="apellidos" placeholder="Ingresa tus apellidos" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico</label>
+                        <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telefono">Número de Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="+57 300 123 4567" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Contraseña</label>
+                        <div class="password-input">
+                            <input type="password" id="password" name="password" placeholder="Mínimo 8 caracteres" required>
+                            <button type="button" class="password-toggle" id="passwordToggle">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="password-requirements">
+                            <small class="requirement">• Mínimo 8 caracteres</small>
+                            <small class="requirement">• Al menos una mayúscula</small>
+                            <small class="requirement">• Al menos un número</small>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirmar Contraseña</label>
+                        <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirma tu contraseña" required>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <span class="checkmark"></span>
+                            Acepto los <a href="#" class="link">términos y condiciones</a> y <a href="#" class="link">beneficios de privacidad</a>
+                        </label>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="next-btn" id="nextStep1">
+                            Siguiente
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="9,18 15,12 9,6"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Step 2: Información del Parqueadero -->
+            <div class="form-section step-content" id="step2" style="display: none;">
+                <h2 class="section-title">Información del Parqueadero</h2>
+                <p class="section-subtitle">Proporciona los datos de tu parqueadero</p>
+
+                <form class="registration-form" id="step2Form">
+                    <div class="form-group">
+                        <label for="nombreParqueadero">Nombre del Parqueadero</label>
+                        <input type="text" id="nombreParqueadero" name="nombreParqueadero" placeholder="Ej: Parqueadero Central" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="direccion">Dirección</label>
+                        <input type="text" id="direccion" name="direccion" placeholder="Calle 123 #45-67" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="ciudad">Ciudad</label>
+                            <input type="text" id="ciudad" name="ciudad" placeholder="Bogotá" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="codigoPostal">Código Postal</label>
+                            <input type="text" id="codigoPostal" name="codigoPostal" placeholder="110111" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="capacidadTotal">Capacidad Total</label>
+                            <input type="number" id="capacidadTotal" name="capacidadTotal" placeholder="50" min="1" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="precioHora">Precio por Hora ($)</label>
+                            <input type="number" id="precioHora" name="precioHora" placeholder="2000" min="0" step="100" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="descripcion">Descripción del Parqueadero</label>
+                        <textarea id="descripcion" name="descripcion" placeholder="Describe las características de tu parqueadero..." rows="4"></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="back-btn" id="backStep2">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="15,18 9,12 15,6"></polyline>
+                            </svg>
+                            Anterior
+                        </button>
+                        <button type="button" class="next-btn" id="nextStep2">
+                            Siguiente
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="9,18 15,12 9,6"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Step 3: Configuración -->
+            <div class="form-section step-content" id="step3" style="display: none;">
+                <h2 class="section-title">Configuración</h2>
+                <p class="section-subtitle">Configura las opciones de tu parqueadero</p>
+
+                <form class="registration-form" id="step3Form">
+                    <div class="form-group">
+                        <label>Horarios de Operación</label>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="horaApertura">Hora de Apertura</label>
+                                <input type="time" id="horaApertura" name="horaApertura" value="06:00" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="horaCierre">Hora de Cierre</label>
+                                <input type="time" id="horaCierre" name="horaCierre" value="22:00" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Servicios Adicionales</label>
+                        <div class="checkbox-grid">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="servicioLavado" name="servicioLavado">
+                                <span class="checkmark"></span>
+                                Servicio de Lavado
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="servicioMantenimiento" name="servicioMantenimiento">
+                                <span class="checkmark"></span>
+                                Servicio de Mantenimiento
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="servicioVigilancia" name="servicioVigilancia">
+                                <span class="checkmark"></span>
+                                Vigilancia 24/7
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="servicioCobro" name="servicioCobro">
+                                <span class="checkmark"></span>
+                                Cobro Automático
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="metodoPago">Métodos de Pago Aceptados</label>
+                        <div class="checkbox-grid">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="pagoEfectivo" name="pagoEfectivo">
+                                <span class="checkmark"></span>
+                                Efectivo
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="pagoTarjeta" name="pagoTarjeta">
+                                <span class="checkmark"></span>
+                                Tarjeta de Crédito/Débito
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="pagoTransferencia" name="pagoTransferencia">
+                                <span class="checkmark"></span>
+                                Transferencia Bancaria
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="back-btn" id="backStep3">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="15,18 9,12 15,6"></polyline>
+                            </svg>
+                            Anterior
+                        </button>
+                        <button type="button" class="next-btn" id="nextStep3">
+                            Siguiente
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="9,18 15,12 9,6"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Step 4: Verificación -->
+            <div class="form-section step-content" id="step4" style="display: none;">
+                <h2 class="section-title">Verificación</h2>
+                <p class="section-subtitle">Revisa y confirma toda la información</p>
+
+                <div class="verification-summary">
+                    <div class="summary-section">
+                        <h3>Datos Personales</h3>
+                        <div class="summary-content" id="personalSummary">
+                            <!-- Se llenará dinámicamente -->
+                        </div>
+                    </div>
+
+                    <div class="summary-section">
+                        <h3>Información del Parqueadero</h3>
+                        <div class="summary-content" id="parkingSummary">
+                            <!-- Se llenará dinámicamente -->
+                        </div>
+                    </div>
+
+                    <div class="summary-section">
+                        <h3>Configuración</h3>
+                        <div class="summary-content" id="configSummary">
+                            <!-- Se llenará dinámicamente -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="back-btn" id="backStep4">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="15,18 9,12 15,6"></polyline>
+                        </svg>
+                        Anterior
+                    </button>
+                    <button type="button" class="submit-btn" id="submitRegistration">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 6L9 17l-5-5"></path>
+                        </svg>
+                        Completar Registro
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="registroadmin.js"></script>
+</body>
+</html>

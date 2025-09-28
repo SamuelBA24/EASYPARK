@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EasyPark - Sistema de Gestión de Parqueaderos</title>
+    <link rel="stylesheet" href="Inicio.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-icon">
+                    <img src="Img/image-removebg-preview.png" alt="Logo de EasyPark">
+                </div>
+                <span class="logo-text">EasyPark</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#inicio" class="nav-link">Inicio</a>
+                <a href="#servicios" class="nav-link">Servicios</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+                <a href="login.html" class="nav-link login-link">Iniciar Sesión</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Sistema de Gestión de Parqueaderos</h1>
+                <p class="hero-subtitle">Gestiona tu parqueadero de manera eficiente y moderna con nuestra plataforma integral</p>
+                <div class="hero-buttons">
+                    <a href="login.html" class="btn btn-primary">Iniciar Sesión</a>
+                    <a href="#servicios" class="btn btn-secondary">Conocer Servicios</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-card">
+                    <i class="fas fa-car"></i>
+                    <h3>Gestión Inteligente</h3>
+                    <p>Controla tu parqueadero desde cualquier lugar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>Para Clientes</h3>
+                    <p>Reserva espacios de parqueo, gestiona tus pagos y disfruta de una experiencia sin complicaciones</p>
+                    <a href="login.html" class="service-link">Acceder como Cliente</a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-cog"></i>
+                    </div>
+                    <h3>Para Administradores</h3>
+                    <p>Gestiona tu parqueadero, controla ingresos, horarios y configura todos los aspectos de tu negocio</p>
+                    <a href="login.html" class="service-link">Acceder como Administrador</a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Reportes y Analytics</h3>
+                    <p>Obtén insights detallados sobre el rendimiento de tu parqueadero y toma decisiones informadas</p>
+                    <a href="login.html" class="service-link">Ver Reportes</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section class="registration">
+        <div class="container">
+            <div class="registration-content">
+                <div class="registration-text">
+                    <h2>¿No tienes una cuenta?</h2>
+                    <p>Únete a nuestra plataforma y comienza a gestionar tu parqueadero de manera profesional</p>
+                    <div class="registration-buttons">
+                        <a href="Registro.html" class="btn btn-outline">Registrarse como Cliente</a>
+                        <a href="registroadmin.html" class="btn btn-outline">Registrarse como Administrador</a>
+                    </div>
+                </div>
+                <div class="registration-image">
+                    <i class="fas fa-users"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>contacto@easypark.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+57 300 123 4567</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Medellin, Colombia</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <img src="Img/image-removebg-preview.png" alt="Logo de EasyPark">
+                        </div>
+                        <span class="logo-text">EasyPark</span>
+                    </div>
+                    <p>Sistema de gestión de parqueaderos inteligente y eficiente</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="login.html">Iniciar Sesión</a></li>
+                        <li><a href="Registro.html">Registro Cliente</a></li>
+                        <li><a href="registroadmin.html">Registro Admin</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 EasyPark. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="inicio.js"></script>
+</body>
+</html>

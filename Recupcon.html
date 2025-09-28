@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar Contraseña</title>
+    <!-- Enlace a la hoja de estilos CSS -->
+    <link rel="stylesheet" href="Recupcon.css">
+    <!-- Importación de la fuente Inter de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="main-container">
+        <!-- Indicador de Pasos -->
+        <div class="step-indicator-container">
+            <div class="steps">
+                <!-- Paso 1 -->
+                <div class="step">
+                    <div id="step-indicator-1" class="step-circle">1</div>
+                    <p id="step-label-1" class="step-label">Correo</p>
+                </div>
+
+                <!-- Línea Conectora 1 -->
+                <div id="step-line-1" class="step-line"></div>
+
+                <!-- Paso 2 -->
+                <div class="step">
+                    <div id="step-indicator-2" class="step-circle">2</div>
+                    <p id="step-label-2" class="step-label">Código</p>
+                </div>
+
+                <!-- Línea Conectora 2 -->
+                <div id="step-line-2" class="step-line"></div>
+
+                <!-- Paso 3 -->
+                <div class="step">
+                    <div id="step-indicator-3" class="step-circle">3</div>
+                    <p id="step-label-3" class="step-label">Nueva Clave</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contenedor del Formulario -->
+        <div class="form-card">
+            
+            <!-- Contenido del Paso 1: Correo Electrónico -->
+            <div id="step-content-1" class="step-content">
+                <div class="icon-wrapper">
+                    <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H5v-2H3v-2H1v-4a6 6 0 016-6h4a6 6 0 016 6z"></path></svg>
+                </div>
+                <h1>Recuperar Contraseña</h1>
+                <p>Ingresa tu correo electrónico para recibir el código de verificación.</p>
+                
+                <form>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico</label>
+                        <div class="input-wrapper">
+                            <svg class="input-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            <input type="email" id="email" placeholder="tu-correo@ejemplo.com">
+                        </div>
+                    </div>
+                    <button id="next-step-1" type="submit" class="btn">
+                        Enviar Código de Verificación
+                    </button>
+                </form>
+            </div>
+
+            <!-- Contenido del Paso 2: Código de Verificación -->
+            <div id="step-content-2" class="step-content hidden">
+                <div class="icon-wrapper">
+                     <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                </div>
+                <h1>Ingresa el Código</h1>
+                <p>Hemos enviado un código de 6 dígitos a tu correo. Por favor, ingrésalo a continuación.</p>
+                
+                <form>
+                    <div class="form-group">
+                        <label for="code">Código de Verificación</label>
+                        <input type="text" id="code" class="code-input" placeholder="------" maxlength="6">
+                    </div>
+                    <button id="next-step-2" type="submit" class="btn">
+                        Verificar Código
+                    </button>
+                </form>
+            </div>
+
+            <!-- Contenido del Paso 3: Nueva Contraseña -->
+            <div id="step-content-3" class="step-content hidden">
+                 <div class="icon-wrapper success">
+                    <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </div>
+                <h1>Crear Nueva Clave</h1>
+                <p>Tu nueva contraseña debe ser segura y fácil de recordar.</p>
+                
+                <form class="form-new-password">
+                    <div class="form-group">
+                        <label for="password">Nueva Contraseña</label>
+                        <input type="password" id="password">
+                    </div>
+                     <div class="form-group">
+                        <label for="confirm-password">Confirmar Contraseña</label>
+                        <input type="password" id="confirm-password">
+                    </div>
+                    <button id="next-step-3" type="submit" class="btn">
+                        Guardar Contraseña
+                    </button>
+                </form>
+            </div>
+        </div>
+        
+        <!-- Enlace para volver -->
+        <div class="back-link-container">
+            <a href="#" class="back-link">~ Volver al inicio de sesión</a>
+        </div>
+    </main>
+    
+    <!-- Enlace al script de JavaScript -->
+    <script src="Recupcon.js"></script>
+</body>
+</html>
